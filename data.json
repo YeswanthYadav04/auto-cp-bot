@@ -1,0 +1,20 @@
+{
+  "guilds": {
+    "1403291036176089200": {
+      "channels": {
+        "daily": 1404404991967498281,
+        "random": 1404404943326023700,
+        "leaderboard": 1404405193709191302,
+        "contest": 1404405110112518164
+      },
+      "users": {
+        "726314488088756356": {
+          "leetcode": "Yeswanth04"
+        }
+      },
+      "points": {},
+      "current_daily": {},
+      "current_random": {}
+    }
+  }
+}
